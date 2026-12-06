@@ -3,28 +3,28 @@
   "count": 3,
   "concepts": [
     {
-      "id": 1,
-      "title": "Le Rasoir d'Ockham",
-      "category": "Prise de décision",
-      "tldr": "Parmi plusieurs explications possibles, la plus simple est généralement la plus probable.",
-      "explanation": "Formulé au XIVe siècle par Guillaume d'Ockham, ce principe invite à éliminer les hypothèses superflues. En ingénierie comme au quotidien, une explication qui repose sur moins de suppositions a statistiquement moins de chances d'être fausse.",
-      "practical_application": "Face à un bug ou un problème complexe aujourd'hui, vérifie d'abord la cause la plus simple avant d'imaginer un scénario élaboré."
+      "title": "Rasoir d’Ockham",
+      "category": "Parcimonie",
+      "tldr": "Privilégiez l’explication la plus simple qui reste suffisante, en éliminant les hypothèses superflues.",
+      "explanation": "Formulé au XIVᵉ siècle par Guillaume d’Ockham, le rasoir d’Ockham stipule que, parmi plusieurs explications compatibles avec les faits, il faut privilégier celle qui introduit le moins d’entités ou d’hypothèses supplémentaires. La simplicité devient ainsi le critère de préférence, à condition qu’elle ne diminue pas la puissance explicative. Ce principe guide la pensée scientifique et la résolution de problèmes en incitant à éliminer le superflu. Il ne s’agit pas d’une règle absolue, mais d’une heuristique visant à réduire la complexité inutile.",
+      "practical_application": "Lors de la conception d’une architecture logicielle, choisissez la solution la plus simple qui satisfait toutes les exigences, en évitant la multiplication inutile d’instances ou de modules. Revoyez régulièrement vos modèles pour identifier et supprimer les éléments redondants.",
+      "id": 1
     },
     {
-      "id": 2,
-      "title": "Biais des Coûts Irrécupérables",
+      "title": "Coût Irrécupérable",
       "category": "Biais Cognitif",
-      "tldr": "Nous persistons souvent dans une mauvaise décision uniquement à cause des ressources déjà investies.",
-      "explanation": "Le Sunk Cost Fallacy pousse à continuer un projet non rentable ou une activité inutile par peur de « perdre » le temps ou l'argent déjà dépensé. Or, ces ressources passées sont définitivement perdues, quelle que soit la décision future.",
-      "practical_application": "Avant de poursuivre une tâche qui stagne, demande-toi : si je repartais de zéro aujourd'hui, est-ce que je m'y engagerais encore ?"
+      "tldr": "Ne laissez pas les dépenses passées dicter vos décisions : privilégiez les bénéfices futurs.",
+      "explanation": "Le biais du coût irrécupérable consiste à persister dans une décision parce que des ressources déjà engagées ne peuvent être récupérées. L’individu surestime la valeur du passé et ignore l’utilité marginale future, violant ainsi le principe de maximisation de l’utilité. Ce raisonnement repose sur le désir de justifier la perte plutôt que sur une évaluation objective des bénéfices attendus.",
+      "practical_application": "Avant de poursuivre un projet, identifiez les dépenses déjà engagées et demandez‑vous si les gains futurs justifient la continuation. Si l’utilité marginale est négative, arrêtez‑vous, même si le coût passé est important.",
+      "id": 2
     },
     {
-      "id": 3,
-      "title": "La Loi de Parkinson",
-      "category": "Productivité",
-      "tldr": "Tout travail s'étale de façon à occuper l'intégralité du temps disponible pour son achèvement.",
-      "explanation": "Énoncée par Cyril Northcote Parkinson, cette loi observe que sans contrainte stricte, une tâche simple finit par consommer toute la journée. Réduire volontairement la fenêtre de temps force la concentration sur l'essentiel.",
-      "practical_application": "Fixe une limite stricte de 45 minutes avec un minuteur sur ta prochaine tâche au lieu de lui allouer toute l'après-midi."
+      "title": "Loi de Parkinson",
+      "category": "Gestion du temps",
+      "tldr": "Le travail s’étire pour occuper le temps qui lui est imparti. Fixer des limites claires empêche cette dilution.",
+      "explanation": "Formulée par Cyril Northcote Parkinson en 1955, la loi de Parkinson stipule que la charge de travail tend à s’ajuster à la durée qui lui est allouée. Ainsi, lorsqu’un délai ou des ressources sont généreusement définis, les tâches se complexifient ou se multiplient pour les occuper. Dans les organisations bureaucratiques, cela se traduit souvent par la création de postes et de procédures supplémentaires pour justifier l’existence même de ces ressources. L’effet est auto‑alimenté et peut entraîner une perte d’efficacité notable.",
+      "practical_application": "Définissez des délais stricts et réduisez les marges de temps inutiles pour chaque tâche. Revoyez régulièrement les livrables afin d’éliminer les activités qui n’ajoutent pas de valeur réelle.",
+      "id": 3
     }
   ]
 }
