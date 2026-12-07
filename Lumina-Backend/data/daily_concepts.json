@@ -1,30 +1,86 @@
 {
-  "date": "2026-11-25",
-  "count": 3,
+  "date": "2026-12-07",
+  "count": 10,
   "concepts": [
     {
       "title": "Rasoir d’Ockham",
       "category": "Parcimonie",
-      "tldr": "Privilégiez l’explication la plus simple qui reste suffisante, en éliminant les hypothèses superflues.",
-      "explanation": "Formulé au XIVᵉ siècle par Guillaume d’Ockham, le rasoir d’Ockham stipule que, parmi plusieurs explications compatibles avec les faits, il faut privilégier celle qui introduit le moins d’entités ou d’hypothèses supplémentaires. La simplicité devient ainsi le critère de préférence, à condition qu’elle ne diminue pas la puissance explicative. Ce principe guide la pensée scientifique et la résolution de problèmes en incitant à éliminer le superflu. Il ne s’agit pas d’une règle absolue, mais d’une heuristique visant à réduire la complexité inutile.",
-      "practical_application": "Lors de la conception d’une architecture logicielle, choisissez la solution la plus simple qui satisfait toutes les exigences, en évitant la multiplication inutile d’instances ou de modules. Revoyez régulièrement vos modèles pour identifier et supprimer les éléments redondants.",
+      "tldr": "Préférez l’explication la plus simple qui rend compte des faits ; la complexité n’est justifiée que si elle apporte un gain substantiel.",
+      "explanation": "Le rasoir d’Ockham, formulé par le philosophe Guillaume d’Ockham au XIVᵉ siècle, stipule que, parmi des explications compatibles avec les faits, il faut retenir celle qui fait appel au moins d’hypothèses superflues. Cette règle de parcimonie ne prétend pas établir la vérité, mais sert de critère de préférence pour éviter la complexité inutile. En pratique, elle guide le raisonnement scientifique et la modélisation en privilégiant la simplicité lorsqu’elle suffit à expliquer les données.",
+      "practical_application": "Lorsque vous choisissez un modèle analytique, comparez d’abord les solutions les plus simples et ne passez à une approche plus complexe que si les performances sont nettement supérieures. Ainsi, vous limitez le risque de sur‑ajustement et facilitez l’interprétation des résultats.",
       "id": 1
     },
     {
-      "title": "Coût Irrécupérable",
-      "category": "Biais Cognitif",
-      "tldr": "Ne laissez pas les dépenses passées dicter vos décisions : privilégiez les bénéfices futurs.",
-      "explanation": "Le biais du coût irrécupérable consiste à persister dans une décision parce que des ressources déjà engagées ne peuvent être récupérées. L’individu surestime la valeur du passé et ignore l’utilité marginale future, violant ainsi le principe de maximisation de l’utilité. Ce raisonnement repose sur le désir de justifier la perte plutôt que sur une évaluation objective des bénéfices attendus.",
-      "practical_application": "Avant de poursuivre un projet, identifiez les dépenses déjà engagées et demandez‑vous si les gains futurs justifient la continuation. Si l’utilité marginale est négative, arrêtez‑vous, même si le coût passé est important.",
+      "title": "Coût irrécupérable",
+      "category": "Biais cognitif",
+      "tldr": "Ne laissez pas les dépenses passées guider vos décisions : basez‑vous sur les bénéfices futurs attendus.",
+      "explanation": "Le biais du coût irrécupérable désigne la tendance à persister dans une décision en se fondant sur les ressources déjà engagées (temps, argent, effort) plutôt que sur les bénéfices futurs attendus. Cette pondération erronée conduit à maintenir des actions dont la rentabilité marginale est négative. Le phénomène a été identifié dès les années 1920 par Arthur C. Pigou et popularisé en psychologie économique par Thaler et Kahneman. Il illustre comment l’attachement aux investissements passés peut masquer une évaluation rationnelle des alternatives.",
+      "practical_application": "Avant de poursuivre un projet, réévaluez-le uniquement à l’aune des gains attendus aujourd’hui, en ignorant les dépenses déjà engagées. Si les bénéfices futurs sont négatifs, décidez d’arrêter, même si cela implique de « perdre » les investissements antérieurs.",
       "id": 2
     },
     {
       "title": "Loi de Parkinson",
       "category": "Gestion du temps",
-      "tldr": "Le travail s’étire pour occuper le temps qui lui est imparti. Fixer des limites claires empêche cette dilution.",
-      "explanation": "Formulée par Cyril Northcote Parkinson en 1955, la loi de Parkinson stipule que la charge de travail tend à s’ajuster à la durée qui lui est allouée. Ainsi, lorsqu’un délai ou des ressources sont généreusement définis, les tâches se complexifient ou se multiplient pour les occuper. Dans les organisations bureaucratiques, cela se traduit souvent par la création de postes et de procédures supplémentaires pour justifier l’existence même de ces ressources. L’effet est auto‑alimenté et peut entraîner une perte d’efficacité notable.",
-      "practical_application": "Définissez des délais stricts et réduisez les marges de temps inutiles pour chaque tâche. Revoyez régulièrement les livrables afin d’éliminer les activités qui n’ajoutent pas de valeur réelle.",
+      "tldr": "Le travail s’étire pour remplir le temps disponible ; fixer des échéances courtes et des livrables clairs empêche la dilution des efforts.",
+      "explanation": "La loi de Parkinson, formulée par Cyril Northcote Parkinson, stipule que le travail s'étend pour occuper le temps qui lui est imparti. Plus on alloue de temps à une tâche, plus les exigences et la complexité augmentent, souvent sans valeur ajoutée. Ce phénomène se reproduit à l’échelle organisationnelle, où les structures bureaucratiques gonflent proportionnellement aux ressources disponibles. En pratique, il conduit à des projets qui s’allongent inutilement.",
+      "practical_application": "Définissez des délais stricts et des livrables minimaux pour chaque phase de travail. Révisez régulièrement les objectifs afin d’éliminer les tâches non essentielles avant qu’elles n’occupent du temps supplémentaire.",
       "id": 3
+    },
+    {
+      "title": "Loi de Goodhart",
+      "category": "Biais Cognitif",
+      "tldr": "Quand une mesure devient un objectif, elle se dégrade comme indicateur fiable. Surveillez la corrélation entre KPI et vraie valeur pour éviter le click‑bait des métriques.",
+      "explanation": "La loi de Goodhart, formulée par l'économiste Charles Goodhart en 1975, stipule qu'une fois qu'une mesure devient un objectif, elle cesse d'être un indicateur fiable. Le mécanisme repose sur l'adaptation des agents qui optimisent la métrique plutôt que la variable sous‑jacent, corrompant ainsi le signal. L'exemple du taux de clics (CTR) illustre comment la recherche de ce chiffre a engendré du click‑bait, augmentant l'indicateur sans améliorer la valeur réelle pour l'utilisateur.",
+      "practical_application": "Avant de fixer une métrique comme cible, vérifiez qu'elle reste corrélée à l'objectif réel et combinez‑la avec d'autres indicateurs qualitatifs. Réévaluez régulièrement les KPI pour détecter les dérives et ajuster les objectifs en conséquence.",
+      "id": 4
+    },
+    {
+      "title": "Effet Dunning‑Kruger",
+      "category": "Biais Cognitif",
+      "tldr": "Les novices surestiment leurs compétences, les experts les sous‑estiment ; la méta‑évaluation objective permet de corriger ce biais.",
+      "explanation": "L’effet Dunning‑Kruger désigne la tendance des individus peu compétents à surestimer leurs capacités, du fait d’une métacognition insuffisante. Incapables d’identifier leurs erreurs, ils projettent leurs performances sur la moyenne. À l’inverse, les experts, conscients de la complexité du sujet, tendent à sous‑évaluer leur niveau. Ce déséquilibre résulte d’une méconnaissance de ses propres limites.",
+      "practical_application": "Avant de valider un livrable, sollicitez systématiquement une revue externe, même si vous vous sentez confiant. Utilisez des check‑lists objectives pour mesurer votre performance plutôt que votre impression.",
+      "id": 5
+    },
+    {
+      "title": "Inversion",
+      "category": "Prise de décision",
+      "tldr": "Demandez ce qui ferait échouer votre objectif, éliminez ces risques, puis avancez sur les solutions viables.",
+      "explanation": "L’inversion consiste à reformuler un problème en se demandant d’abord ce qui pourrait le faire échouer, puis à éliminer ces causes. Cette approche, popularisée par Charlie Munger, transforme la recherche de la meilleure solution en une démarche de prévention des erreurs. En identifiant les scénarios négatifs, on réduit l’incertitude et on simplifie la prise de décision. Elle s’appuie sur la tradition de la via negativa et la méthode socratique d’inversion.",
+      "practical_application": "Pour un projet, dressez une courte liste des facteurs qui pourraient le compromettre et concevez des actions pour les neutraliser. Une fois ces risques éliminés, concentrez vos efforts sur les options restantes.",
+      "id": 6
+    },
+    {
+      "title": "Principe de Pareto (80/20)",
+      "category": "Gestion des priorités",
+      "tldr": "80 % des résultats découlent de 20 % des actions ; focalisez‑vous sur ces actions clés pour optimiser votre efficacité.",
+      "explanation": "Le principe de Pareto, formulé par l’économiste Vilfredo Pareto, observe qu’environ 80 % des effets proviennent de 20 % des causes. Cette distribution asymétrique, souvent décrite par une loi de puissance, se retrouve dans de nombreux systèmes complexes, du revenu national aux flux d’information. En management, J. M. Juran a popularisé son usage pour identifier les leviers majeurs d’amélioration. Ainsi, concentrer ses efforts sur la petite fraction d’éléments critiques maximise l’impact global.",
+      "practical_application": "Listez vos tâches ou projets et repérez les 20 % qui génèrent le plus de valeur ou de résultats. Allouez‑leur la majeure partie de votre temps et déléguez ou éliminez le reste.",
+      "id": 7
+    },
+    {
+      "title": "Pensée par premiers principes",
+      "category": "Résolution de problèmes",
+      "tldr": "Décomposez le problème jusqu’aux axiomes irréductibles, puis reconstruisez la solution à partir de ces bases.",
+      "explanation": "Le raisonnement par premiers principes consiste à remonter à la vérité fondamentale d’un problème, en éliminant les hypothèses héritées et les analogies. On identifie d’abord le problème, puis on décompose chaque composante jusqu’à atteindre des axiomes indémontrables, tels que les lois physiques ou les contraintes matérielles. Enfin, on reconstruit une solution en combinant ces axiomes de façon originale. Cette méthode, issue d’Aristote et popularisée par Elon Musk, favorise l’innovation disruptive.",
+      "practical_application": "Choisissez un défi actuel, listez les hypothèses que vous tenez pour acquises, puis questionnez chacune jusqu’à atteindre une vérité fondamentale. Re‑assemblez les éléments à partir de ces vérités pour concevoir une solution qui ne repose sur aucune « bonne pratique » préexistante.",
+      "id": 8
+    },
+    {
+      "title": "Lindy Effect",
+      "category": "Durabilité culturelle",
+      "tldr": "Un phénomène qui a survécu longtemps a plus de chances de perdurer encore.",
+      "explanation": "Le Lindy Effect, introduit par Albert Goldman et popularisé par Benoît Mandelbrot puis Nassim Taleb, stipule que la durée de vie future d’un phénomène non‑dégradable est proportionnelle à son âge actuel. Plus un objet, une idée ou une technologie a survécu, plus il possède de « capital de robustesse » face à l’obsolescence, car seules les formes les plus résistantes persistent. Cette règle s’appuie sur des observations empiriques et sur des modèles statistiques de survie. Elle permet d’estimer la longévité probable d’artefacts culturels en se basant uniquement sur leur ancienneté.",
+      "practical_application": "Lorsque vous choisissez une technologie ou un cadre de travail, privilégiez ceux qui ont déjà fait leurs preuves sur plusieurs décennies, comme le langage C, afin de réduire le risque d’obsolescence rapide. Évaluez la pertinence d’investir dans des outils récents en comparant leur âge à celui de solutions éprouvées.",
+      "id": 9
+    },
+    {
+      "title": "Loi de Conway",
+      "category": "Architecture logicielle",
+      "tldr": "La structure du logiciel reproduit la structure de communication de l’équipe ; des équipes petites et autonomes produisent des systèmes modulaires.",
+      "explanation": "Formulée par Melvin Conway en 1968, cette loi affirme que la structure d’un système logiciel reproduit la structure de communication de l’équipe qui le conçoit. Chaque groupe de développeurs possède des canaux de communication distincts, et les frontières de ces canaux se traduisent en frontières techniques du produit. Ainsi, les dépendances entre modules reflètent les dépendances organisationnelles. L’observation s’applique également aux API, bases de données et dépôts.",
+      "practical_application": "Organisez vos équipes en petites unités autonomes (ex. équipes « two‑pizza ») et attribuez‑leur un périmètre technique clairement délimité. Limitez les points de contact entre équipes pour éviter la création de dépendances inutiles dans le code.",
+      "id": 10
     }
   ]
 }

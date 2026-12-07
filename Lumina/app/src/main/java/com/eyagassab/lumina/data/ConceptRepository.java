@@ -34,6 +34,17 @@ public class ConceptRepository {
     }
 
     /**
+     * Insère les concepts d'exemple si la base locale est vide (premier lancement hors-ligne).
+     * Bloquant : à appeler uniquement sur un thread d'arrière-plan (Room refuse le thread principal).
+     */
+    public void seedIfEmptyBlocking() {
+        if (conceptDao.getCount() == 0) {
+            conceptDao.insertAll(SampleData.getConcepts());
+            Log.i(TAG, "Base vide : concepts d'exemple insérés.");
+        }
+    }
+
+    /**
      * Synchronisation bloquante (à appeler uniquement sur un thread d'arrière-plan ou un Worker).
      * Retourne true si les données ont été récupérées et enregistrées dans Room, false sinon.
      * Ne supprime jamais les données locales en cas d'erreur réseau.
@@ -56,7 +67,9 @@ public class ConceptRepository {
                 ));
             }
 
-            conceptDao.insertAll(entities);
+            if (!entities.isEmpty()) {
+                conceptDao.replaceAll(entities);
+            }
             Log.i(TAG, "Synchronisation réussie : " + entities.size() + " concepts enregistrés dans Room.");
             return true;
         } catch (IOException e) {

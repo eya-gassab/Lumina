@@ -28,6 +28,13 @@ if __name__ == "__main__":
         "Le Rasoir d'Ockham",
         "Le Biais des Coûts Irrécupérables (Sunk Cost Fallacy)",
         "La Loi de Parkinson",
+        "La Loi de Goodhart (Quand une mesure devient un objectif)",
+        "L'Effet Dunning-Kruger",
+        "L'Inversion (Penser à l'envers selon Charlie Munger)",
+        "Le Principe de Pareto (Règle des 80/20)",
+        "La Pensée des Premiers Principes (First Principles Thinking)",
+        "L'Effet Lindy",
+        "La Loi de Conway (Architecture logicielle et organisation)",
     ]
     concepts = run_factory(sample_topics)
     saved = save_daily_concepts(concepts)

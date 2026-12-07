@@ -5,7 +5,9 @@ import android.content.Context;
 import androidx.work.BackoffPolicy;
 import androidx.work.Constraints;
 import androidx.work.ExistingPeriodicWorkPolicy;
+import androidx.work.ExistingWorkPolicy;
 import androidx.work.NetworkType;
+import androidx.work.OneTimeWorkRequest;
 import androidx.work.PeriodicWorkRequest;
 import androidx.work.WorkManager;
 
@@ -42,5 +44,14 @@ public final class SyncScheduler {
                 ExistingPeriodicWorkPolicy.KEEP,
                 syncRequest
         );
+    }
+
+    public static void syncNow(Context context) {
+        OneTimeWorkRequest req = new OneTimeWorkRequest.Builder(DailySyncWorker.class)
+                .setConstraints(new Constraints.Builder()
+                        .setRequiredNetworkType(NetworkType.CONNECTED).build())
+                .build();
+        WorkManager.getInstance(context.getApplicationContext())
+                .enqueueUniqueWork("lumina_sync_now", ExistingWorkPolicy.REPLACE, req);
     }
 }

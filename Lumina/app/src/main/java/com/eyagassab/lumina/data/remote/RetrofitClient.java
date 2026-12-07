@@ -1,12 +1,14 @@
 package com.eyagassab.lumina.data.remote;
 
+import com.eyagassab.lumina.BuildConfig;
+
 import retrofit2.Retrofit;
 import retrofit2.converter.gson.GsonConverterFactory;
 
 public final class RetrofitClient {
 
-    // 10.0.2.2 est l'alias spécial de l'émulateur Android vers localhost de la machine hôte
-    private static final String BASE_URL = "http://127.0.0.1:8000/";
+    // Configurable via -PLUMINA_BASE_URL=... (defaults to 10.0.2.2 for Android emulator -> host localhost)
+    private static final String BASE_URL = BuildConfig.API_BASE_URL;
 
     private static volatile LuminaApiService instance;
 

@@ -18,10 +18,13 @@ public abstract class LuminaDatabase extends RoomDatabase {
             synchronized (LuminaDatabase.class) {
                 if (instance == null) {
                     instance = Room.databaseBuilder(
-                            context.getApplicationContext(),
-                            LuminaDatabase.class,
-                            "lumina_database"
-                    ).build();
+                                    context.getApplicationContext(),
+                                    LuminaDatabase.class,
+                                    "lumina_database"
+                            )
+                            // Dev uniquement : recrée la base si le schéma change au lieu de planter.
+                            .fallbackToDestructiveMigration()
+                            .build();
                 }
             }
         }
