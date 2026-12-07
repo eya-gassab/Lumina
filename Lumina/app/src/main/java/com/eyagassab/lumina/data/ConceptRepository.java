@@ -33,6 +33,16 @@ public class ConceptRepository {
         return conceptDao.observeAllConcepts();
     }
 
+    /** Observe uniquement les concepts sauvegardés en favoris. */
+    public LiveData<List<Concept>> observeBookmarks() {
+        return conceptDao.observeBookmarkedConcepts();
+    }
+
+    /** Met à jour l'état favori d'un concept (bloquant : thread d'arrière-plan uniquement). */
+    public void setBookmarkedBlocking(int conceptId, boolean bookmarked) {
+        conceptDao.setBookmarked(conceptId, bookmarked);
+    }
+
     /**
      * Insère les concepts d'exemple si la base locale est vide (premier lancement hors-ligne).
      * Bloquant : à appeler uniquement sur un thread d'arrière-plan (Room refuse le thread principal).
@@ -68,7 +78,7 @@ public class ConceptRepository {
             }
 
             if (!entities.isEmpty()) {
-                conceptDao.replaceAll(entities);
+                conceptDao.syncConceptsPreservingBookmarks(entities);
             }
             Log.i(TAG, "Synchronisation réussie : " + entities.size() + " concepts enregistrés dans Room.");
             return true;

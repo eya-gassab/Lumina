@@ -3,4 +3,15 @@
     <string name="label_concept">Modèle mental</string>
     <string name="label_tldr">TL;DR</string>
     <string name="label_practice">En pratique</string>
+    <string name="bookmarks_nav_label">Favoris</string>
+    <string name="bookmarks_title">Favoris</string>
+    <string name="bookmarks_empty_title">Aucun favori sauvegardé</string>
+    <string name="bookmarks_empty_subtitle">Double-tapez une carte ou touchez le signet pour la conserver ici.</string>
+    <string name="bookmarks_count_one">%d concept sauvegardé</string>
+    <string name="bookmarks_count_many">%d concepts sauvegardés</string>
+    <string name="bookmarks_button_desc">Ouvrir la liste des favoris</string>
+    <string name="bookmark_toggle_desc">Ajouter ou retirer des favoris</string>
+    <string name="back_button_desc">Retour au fil</string>
+    <string name="hint_double_tap">Double-tap pour sauvegarder</string>
+    <string name="bookmark_saved_label">Enregistré</string>
 </resources>

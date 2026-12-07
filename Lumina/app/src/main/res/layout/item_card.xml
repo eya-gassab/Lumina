@@ -1,19 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/lumina_cream"
+    android:clickable="true"
+    android:focusable="true"
     android:gravity="center_vertical"
     android:orientation="vertical"
     android:paddingHorizontal="32dp"
     android:paddingVertical="32dp">
 
-    <TextView
-        style="@style/LuminaLabel"
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/label_concept" />
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/LuminaLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/label_concept" />
+
+        <ImageButton
+            android:id="@+id/btnBookmark"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/bookmark_toggle_desc"
+            android:padding="8dp"
+            android:src="@drawable/ic_bookmark_outline" />
+    </LinearLayout>
 
     <TextView
         android:id="@+id/tvConcept"
@@ -68,5 +88,15 @@
         android:ellipsize="end"
         android:maxLines="6"
         tools:text="Avant de lancer un projet, écris sur une feuille les trois critères qui comptent vraiment (coût, délai, qualité), classe-les du plus important au moins important, puis décide à l'avance lequel tu accepteras de dégrader si un imprévu arrive, afin de ne pas trancher dans la panique au dernier moment." />
+
+    <TextView
+        android:id="@+id/tvBookmarkHint"
+        style="@style/LuminaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:alpha="0.7"
+        android:text="@string/hint_double_tap"
+        android:textSize="11sp" />
 
 </LinearLayout>

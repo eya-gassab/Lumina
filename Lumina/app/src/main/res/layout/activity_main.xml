@@ -12,4 +12,40 @@
         android:layout_height="match_parent"
         android:orientation="vertical" />
 
+    <LinearLayout
+        android:id="@+id/btnBookmarks"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_pill_surface"
+        android:clickable="true"
+        android:contentDescription="@string/bookmarks_button_desc"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_bookmark_outline" />
+
+        <TextView
+            android:id="@+id/tvBookmarksPill"
+            style="@style/LuminaLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="@string/bookmarks_nav_label"
+            android:textColor="@color/lumina_espresso" />
+    </LinearLayout>
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
 </FrameLayout>

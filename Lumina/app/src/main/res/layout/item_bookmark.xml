@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:background="@drawable/bg_pill_surface"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="top"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvBookmarkTitle"
+            style="@style/LuminaConcept"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="22sp"
+            tools:text="Rasoir d’Ockham" />
+
+        <ImageButton
+            android:id="@+id/btnRemoveBookmark"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/bookmark_toggle_desc"
+            android:padding="6dp"
+            android:src="@drawable/ic_bookmark_filled" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvBookmarkTldr"
+        style="@style/LuminaBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="16sp"
+        tools:text="Privilégiez l’explication la plus simple qui reste suffisante." />
+
+    <TextView
+        style="@style/LuminaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="@string/label_practice" />
+
+    <TextView
+        android:id="@+id/tvBookmarkPractice"
+        style="@style/LuminaBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/lumina_espresso_soft"
+        android:textSize="15sp"
+        tools:text="Comparez d’abord les solutions les plus simples." />
+
+</LinearLayout>

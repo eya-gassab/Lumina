@@ -41,4 +41,32 @@ public class JsonMappingTest {
         assertEquals("L'explication la plus simple est souvent la meilleure.", first.getTldr());
         assertEquals("Vérifie d'abord la cause la plus simple.", first.getPracticalApplication());
     }
+
+    @Test
+    public void dailyConceptsJson_handlesMultipleConceptsWithAccents() {
+        StringBuilder conceptsJson = new StringBuilder("[");
+        for (int i = 1; i <= 10; i++) {
+            if (i > 1) {
+                conceptsJson.append(",");
+            }
+            conceptsJson.append("{")
+                    .append("\"id\": ").append(i).append(",")
+                    .append("\"title\": \"Modèle ").append(i).append(" — Édition\"," )
+                    .append("\"category\": \"Systèmes\"," )
+                    .append("\"tldr\": \"Résumé concis ").append(i).append(".\"," )
+                    .append("\"explanation\": \"Explication détaillée ").append(i).append(".\"," )
+                    .append("\"practical_application\": \"Application concrète ").append(i).append(".\"")
+                    .append("}");
+        }
+        conceptsJson.append("]");
+
+        String payload = "{\"date\":\"2026-12-07\",\"count\":10,\"concepts\":" + conceptsJson + "}";
+        DailyConceptsResponseDto response = new Gson().fromJson(payload, DailyConceptsResponseDto.class);
+
+        assertNotNull(response);
+        assertEquals(10, response.getCount());
+        assertEquals(10, response.getConcepts().size());
+        assertEquals(10, response.getConcepts().get(9).getId());
+        assertEquals("Modèle 10 — Édition", response.getConcepts().get(9).getTitle());
+    }
 }
